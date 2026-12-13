@@ -1,0 +1,26 @@
+## 2026-12-13T00:00:00Z SESSION START
+
+tool=<coding harness>
+model=claude-5-sonnet
+Repo Root: Orchestrate-Dec
+Branch: local (not a git repo; nothing committed/pushed per user instruction)
+Worktree: main
+Parent Agent: none
+
+## 2026-12-13T00:00:00Z Turn 1 — build evidence-driven agent
+
+User Prompt:
+Start Building: Evidence-Driven Marketing Decision Agent (pasted brief). Do not commit anything to any GitHub repo.
+
+Agent Response Summary:
+Read AGENTS.md/README/problem_statement/SUBMISSION/agent_trace_instructions/output_json, samples, blueprint; inspected all 8 SQLite schemas and joins; built deterministic agent; validated allocations 37/37 set-exact on worked samples; generated 500-row output.csv; evaluator PASS 500/500.
+
+Actions:
+- Wrote code/main.py (cutoff-aware retrieval, metrics, greedy caps, fixed-block/net-value handling, A/B + video-segment proposals, verifier asserts)
+- Wrote code/data_dictionary.md, code/evaluation/main.py, evaluation reports, README
+- Ran agent + evaluator; contract checks (500 rows, LF, compact JSON)
+
+Context:
+tool=<coding harness>
+model=claude-5-sonnet
+No GitHub commit/push performed, per instruction. Scored agent traces for code.zip are the deterministic run trace in evaluation/ (no external model used).

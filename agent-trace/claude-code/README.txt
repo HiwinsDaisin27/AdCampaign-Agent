@@ -1,0 +1,1 @@
+Coding-agent trace staging: see log.txt. Original structured session JSONL must be exported after session close per agent_trace_instructions.md; this file marks the staging location and is not a substitute for the real export.
